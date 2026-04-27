@@ -2,7 +2,8 @@
 🏦 Banking System – Spring Boot REST API
 Online Banking System using Spring Boot REST APIs
 
-A backend banking application that simulates real-world banking operations such as user management, account operations, and money transactions using Spring Boot and MySQL.
+A backend banking application that simulates real-world banking operations such as user management, 
+account operations, and money transactions using Spring Boot and MySQL.
 
 🚀 Key Highlights
 🔐 User registration & login system
